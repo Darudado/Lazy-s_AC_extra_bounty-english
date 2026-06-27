@@ -1,0 +1,67 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 30,
+    "fluxVents": 28,
+    "goalVariant": false,
+    "hullId": "tesseract",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+        "safetyoverrides",
+        "fluxcoil",
+        "extendedshieldemitter",
+        "frontemitter",
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+        "safetyoverrides",
+        "fluxcoil",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+        "safetyoverrides",
+        "fluxcoil",
+    ],
+    "suppressedMods": [],
+    "variantId": "tesseract_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 009": "plasma",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 008": "cryoblaster",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "lightneedler",
+                "WS 005": "lightneedler",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 010": "heavyblaster",
+                "WS 007": "cryoblaster",
+                "WS 006": "heavyblaster",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

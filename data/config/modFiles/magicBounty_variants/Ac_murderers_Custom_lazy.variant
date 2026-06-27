@@ -1,0 +1,44 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 27,
+    "goalVariant": false,
+    "hullId": "Ac_murderers",
+    "hullMods": [
+        "fluxdistributor",
+        "hardenedshieldemitter",
+        "targetingunit",
+        "stabilizedshieldemitter",
+    ],
+    "permaMods": [
+        "fluxdistributor",
+        "hardenedshieldemitter",
+        "targetingunit",
+    ],
+    "sMods": [
+        "fluxdistributor",
+        "hardenedshieldemitter",
+        "targetingunit",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_murderers_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0008": "Ac_constraintsblaster",
+                "WS0009": "Ac_constraintsblaster",
+                "WS0006": "Ac_constraintsblaster",
+                "WS0007": "Ac_constraintsblaster",
+                "WS0004": "Ac_constraintsblaster",
+                "WS0005": "Ac_constraintsblaster",
+                "WS0001": "Ac_constraintsblaster",
+                "WS0003": "Ac_constraintsblaster",
+                "WS0002": "Ac_constraintsblaster",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

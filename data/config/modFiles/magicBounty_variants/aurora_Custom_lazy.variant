@@ -1,0 +1,92 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 19,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "aurora",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "magazines",
+        "missleracks",
+        "safetyoverrides",
+        "converted_hangar",
+        "ecm",
+        "fluxcoil",
+        "nav_relay",
+        "unstable_injector",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "magazines",
+        "missleracks",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "magazines",
+        "missleracks",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "aurora_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 009": "phasecl",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 010": "sabot",
+                "WS 013": "sabot",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 012": "atropos",
+                "WS 011": "atropos",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 006": "sabotpod",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 008": "ionpulser",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 007": "heavyblaster",
+            }
+        },
+    ],
+    "wings": [
+        "sarissa_wing",
+    ],
+    "modules": [],
+}

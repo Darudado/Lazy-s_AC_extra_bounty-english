@@ -1,0 +1,71 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 25,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "eagle_LG",
+    "hullMods": [
+        "blast_doors",
+        "heavyarmor",
+        "reinforcedhull",
+        "safetyoverrides",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "permaMods": [
+        "blast_doors",
+        "heavyarmor",
+        "reinforcedhull",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "sMods": [
+        "blast_doors",
+        "heavyarmor",
+        "reinforcedhull",
+    ],
+    "suppressedMods": [],
+    "variantId": "eagle_LG_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 008": "heavyac",
+                "WS 007": "kineticblaster",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "harpoon",
+                "WS 002": "harpoon",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 013": "heavyac",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 009": "kineticblaster",
+                "WS 005": "kineticblaster",
+                "WS 006": "kineticblaster",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

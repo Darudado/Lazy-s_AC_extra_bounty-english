@@ -1,0 +1,65 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 50,
+    "goalVariant": false,
+    "hullId": "Ac_Astle",
+    "hullMods": [
+        "auxiliarythrusters",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "frontemitter",
+        "stabilizedshieldemitter",
+        
+    ],
+    "permaMods": [
+        "auxiliarythrusters",
+        "fluxcoil",
+        "hardenedshieldemitter",
+    ],
+    "sMods": [
+        "auxiliarythrusters",
+        "fluxcoil",
+        "hardenedshieldemitter",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Astle_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0011": "Ac_constraintsblaster",
+                "WS0021": "Ac_constraintsblaster",
+                "WS0003": "Ac_constraintsblaster",
+                "WS0004": "Ac_constraintsblaster",
+                "WS0010": "Ac_constraintsblaster",
+                "WS0020": "Ac_constraintsblaster",
+                "WS0007": "Ac_constraintsblaster",
+                "WS0008": "Ac_constraintsblaster",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0001": "pilum_large",
+                "WS0002": "pilum_large",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0009": "mininglaser",
+            }
+        },
+    ],
+    "wings": [
+        "sarissa_wing",
+        "sarissa_wing",
+        "sarissa_wing",
+        "sarissa_wing",
+    ],
+    "modules": [],
+}

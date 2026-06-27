@@ -1,0 +1,52 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 30,
+    "fluxVents": 12,
+    "goalVariant": false,
+    "hullId": "Ac_Demolisher",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+        "autorepair",
+        "fluxbreakers",
+        "fluxcoil",
+        "safetyoverrides",
+        "stabilizedshieldemitter",
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Demolisher_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0014": "Ac_constraintsblaster",
+                "WS0018": "Ac_constraintsblaster",
+                "WS0017": "Ac_constraintsblaster",
+                "WS0016": "Ac_constraintsblaster",
+                "WS0015": "Ac_constraintsblaster",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "Ac_constraintsblaster",
+                "WS0002": "Ac_constraintsblaster",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

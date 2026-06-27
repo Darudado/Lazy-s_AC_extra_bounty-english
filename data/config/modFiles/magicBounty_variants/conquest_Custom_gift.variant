@@ -1,0 +1,79 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 50,
+    "goalVariant": false,
+    "hullId": "conquest",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "missleracks",
+        "targetingunit",
+        "armoredweapons",
+        "autorepair",
+        "reinforcedhull",
+        "stabilizedshieldemitter",
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "missleracks",
+        "targetingunit",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "missleracks",
+        "targetingunit",
+    ],
+    "suppressedMods": [],
+    "variantId": "conquest_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "hydra",
+                "WS 002": "hydra",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 019": "dragon",
+                "WS 020": "dragon",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 012": "mjolnir",
+                "WS 011": "mjolnir",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 022": "ionbeam",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 014": "devastator",
+                "WS 013": "devastator",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 015": "flak",
+                "WS 016": "flak",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,59 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "tempest",
+    "hullMods": [
+        "ecm",
+        "nav_relay",
+        "unstable_injector",
+        "safetyoverrides",
+        "fluxcoil",
+        "high_scatter_amp",
+        "missleracks",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "ecm",
+        "nav_relay",
+        "unstable_injector",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "ecm",
+        "nav_relay",
+        "unstable_injector",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "tempest_Custom_lazy_2",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "phasebeam",
+                "WS 002": "phasebeam",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "sabot",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,60 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 20,
+    "fluxVents": 8,
+    "goalVariant": false,
+    "hullId": "shrike",
+    "hullMods": [
+        "ecm",
+        "magazines",
+        "nav_relay",
+        "safetyoverrides",
+        "converted_hangar",
+        "missleracks",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "ecm",
+        "magazines",
+        "nav_relay",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "ecm",
+        "magazines",
+        "nav_relay",
+        "safetyoverrides",
+        
+    ],
+    "suppressedMods": [],
+    "variantId": "shrike_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "ionpulser",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 005": "phasecl",
+            }
+        },
+    ],
+    "wings": [
+        "sarissa_wing",
+    ],
+    "modules": [],
+}

@@ -1,0 +1,79 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 50,
+    "goalVariant": false,
+    "hullId": "Ac_holy_see",
+    "hullMods": [
+        "advancedoptics",
+        "hardenedshieldemitter",
+        "fluxdistributor",
+        "ecm",
+        "fluxcoil",
+        "turretgyros",
+        "nav_relay",
+    ],
+    "permaMods": [
+        "advancedoptics",
+        "hardenedshieldemitter",
+        "fluxdistributor",
+    ],
+    "sMods": [
+        "advancedoptics",
+        "hardenedshieldemitter",
+        "fluxdistributor",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_holy_see_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0008": "tachyonlance",
+                "WS0009": "tachyonlance",
+                "WS0006": "tachyonlance",
+                "WS0007": "tachyonlance",
+                "WS0005": "tachyonlance",
+                "WS0010": "tachyonlance",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0030": "gravitonbeam",
+                "WS0035": "gravitonbeam",
+                "WS0036": "gravitonbeam",
+                "WS0012": "gravitonbeam",
+                "WS0029": "gravitonbeam",
+                "WS0011": "gravitonbeam",
+                "WS0046": "gravitonbeam",
+                "WS0045": "gravitonbeam",
+                "WS0040": "gravitonbeam",
+                "WS0039": "gravitonbeam",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0031": "taclaser",
+                "WS0032": "taclaser",
+                "WS0033": "taclaser",
+                "WS0034": "taclaser",
+                "WS0027": "taclaser",
+                "WS0028": "taclaser",
+                "WS0042": "taclaser",
+                "WS0041": "taclaser",
+                "WS0038": "taclaser",
+                "WS0037": "taclaser",
+            }
+        },
+    ],
+    "wings": [
+        "wasp_wing",
+        "wasp_wing",
+    ],
+    "modules": [],
+}

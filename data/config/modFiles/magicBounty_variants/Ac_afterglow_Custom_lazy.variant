@@ -1,0 +1,68 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 30,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "Ac_afterglow",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "magazines",
+        "missleracks",
+        "safetyoverrides",
+        "ecm",
+        "nav_relay",
+        "targetingunit",
+        "unstable_injector",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "magazines",
+        "missleracks",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "magazines",
+        "missleracks",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_afterglow_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0004": "Ac_ioncannon",
+                "WS0003": "Ac_ioncannon",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0009": "phasecl",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "heavyneedler",
+                "WS0002": "heavyneedler",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,38 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 2,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "condor",
+    "hullMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+    ],
+    "permaMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+    ],
+    "sMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+    ],
+    "suppressedMods": [],
+    "variantId": "condor_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "pilum",
+            }
+        },
+    ],
+    "wings": [
+        "Ac_ash",
+        "Ac_ash",
+    ],
+    "modules": [],
+}

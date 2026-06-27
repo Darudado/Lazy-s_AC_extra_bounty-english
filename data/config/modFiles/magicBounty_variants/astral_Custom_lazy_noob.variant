@@ -1,0 +1,91 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 39,
+    "goalVariant": false,
+    "hullId": "astral",
+    "hullMods": [
+        "eccm",
+        "hardenedshieldemitter",
+        "missleracks",
+        "targetingunit",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "permaMods": [
+        "eccm",
+        "hardenedshieldemitter",
+        "missleracks",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "sMods": [
+        "eccm",
+        "hardenedshieldemitter",
+        "missleracks",
+    ],
+    "suppressedMods": [],
+    "variantId": "astral_Custom",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 015": "heavyblaster",
+                "WS 014": "heavyblaster",
+                "WS 023": "heavyblaster",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 012": "cyclone",
+                "WS 011": "cyclone",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "taclaser",
+                "WS 002": "taclaser",
+                "WS 003": "taclaser",
+                "WS 005": "taclaser",
+                "WS 004": "taclaser",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 008": "taclaser",
+                "WS 007": "taclaser",
+                "WS 006": "taclaser",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 024": "heavyblaster",
+                "WS 013": "heavyblaster",
+            }
+        },
+    ],
+    "wings": [
+        "talon_wing",
+        "talon_wing",
+        "talon_wing",
+        "talon_wing",
+        "talon_wing",
+        "talon_wing",
+    ],
+    "modules": [],
+}

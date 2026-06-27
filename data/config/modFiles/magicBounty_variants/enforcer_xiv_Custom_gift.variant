@@ -1,0 +1,64 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 12,
+    "fluxVents": 20,
+    "goalVariant": false,
+    "hullId": "enforcer_xiv",
+    "hullMods": [
+        "converted_hangar",
+        "hardenedshieldemitter",
+        "missleracks",
+        "heavyarmor",
+        "reinforcedhull",
+        "targetingunit",
+    ],
+    "permaMods": [
+        "converted_hangar",
+        "hardenedshieldemitter",
+        "missleracks",
+    ],
+    "sMods": [
+        "converted_hangar",
+        "hardenedshieldemitter",
+        "missleracks",
+    ],
+    "suppressedMods": [],
+    "variantId": "enforcer_xiv_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 009": "atropos",
+                "WS 006": "atropos",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 008": "sabot",
+                "WS 007": "sabot",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "heavymauler",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "lightneedler",
+                "WS 004": "lightneedler",
+            }
+        },
+    ],
+    "wings": [
+        "broadsword_wing",
+    ],
+    "modules": [],
+}

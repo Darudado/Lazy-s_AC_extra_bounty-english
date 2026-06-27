@@ -1,0 +1,77 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 33,
+    "goalVariant": false,
+    "hullId": "radiant",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "missleracks",
+        "targetingunit",
+        "safetyoverrides",
+        "eccm",
+        "fluxcoil",
+        "frontemitter",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "missleracks",
+        "targetingunit",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "missleracks",
+        "targetingunit",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "radiant_Custom_lazy_losecontrol",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "plasma",
+                "WS 001": "plasma",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 002": "cyclone",
+                "WS 004": "cyclone",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 008": "phasecl",
+                "WS 005": "phasecl",
+                "WS 007": "phasecl",
+                "WS 006": "phasecl",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "tachyonlance",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

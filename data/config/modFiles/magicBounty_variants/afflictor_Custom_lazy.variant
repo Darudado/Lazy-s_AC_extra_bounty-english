@@ -1,0 +1,54 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 2,
+    "goalVariant": false,
+    "hullId": "afflictor",
+    "hullMods": [
+        "adaptive_coils",
+        "missleracks",
+        "reinforcedhull",
+        "blast_doors",
+        "heavyarmor",
+        
+    ],
+    "permaMods": [
+        "adaptive_coils",
+        "missleracks",
+        "reinforcedhull",
+    ],
+    "sMods": [
+        "adaptive_coils",
+        "missleracks",
+        "reinforcedhull",
+    ],
+    "suppressedMods": [],
+    "variantId": "afflictor_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 006": "amblaster",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "atropos",
+                "WS 004": "atropos",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "lightneedler",
+                "WS 003": "lightneedler",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

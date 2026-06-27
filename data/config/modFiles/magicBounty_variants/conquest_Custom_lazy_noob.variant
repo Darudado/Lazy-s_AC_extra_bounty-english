@@ -1,0 +1,90 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 49,
+    "fluxVents": 50,
+    "goalVariant": false,
+    "hullId": "conquest",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "reinforcedhull",
+        "targetingunit",
+        "fluxcoil",
+        "fluxdistributor",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "reinforcedhull",
+        "targetingunit",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "reinforcedhull",
+        "targetingunit",
+    ],
+    "suppressedMods": [],
+    "variantId": "conquest_Custom",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 012": "mjolnir",
+                "WS 011": "mjolnir",
+                "WS 014": "mjolnir",
+                "WS 013": "mjolnir",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "salamanderpod",
+                "WS 002": "salamanderpod",
+                "WS 019": "salamanderpod",
+                "WS 020": "salamanderpod",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 015": "Ac_heavycannon",
+                "WS 016": "Ac_heavycannon",
+                "WS 017": "Ac_heavycannon",
+                "WS 018": "Ac_heavycannon",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "taclaser",
+                "WS 008": "taclaser",
+                "WS 004": "taclaser",
+                "WS 007": "taclaser",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 009": "taclaser",
+                "WS 010": "taclaser",
+                "WS 023": "ionbeam",
+                "WS 022": "ionbeam",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

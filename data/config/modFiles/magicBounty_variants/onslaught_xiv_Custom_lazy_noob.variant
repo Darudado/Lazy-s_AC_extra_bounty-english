@@ -1,0 +1,97 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 44,
+    "goalVariant": false,
+    "hullId": "onslaught_xiv",
+    "hullMods": [
+        "autorepair",
+        "shield_shunt",
+        "targetingunit",
+        "armoredweapons",
+        "blast_doors",
+        "fluxbreakers",
+        "heavyarmor",
+        "reinforcedhull",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "permaMods": [
+        "autorepair",
+        "shield_shunt",
+        "targetingunit",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "sMods": [
+        "autorepair",
+        "shield_shunt",
+        "targetingunit",
+    ],
+    "suppressedMods": [],
+    "variantId": "onslaught_xiv_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 016": "tpc",
+                "WS 017": "tpc",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 021": "gazerpod",
+                "WS 024": "gazerpod",
+                "WS 023": "gazerpod",
+                "WS 022": "gazerpod",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 018": "gauss",
+                "WS 020": "gauss",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 019": "gauss",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 015": "lightdualmg",
+                "WS 001": "lightdualmg",
+                "WS 002": "lightdualmg",
+                "WS 003": "lightdualmg",
+                "WS 009": "lightdualmg",
+                "WS 008": "lightdualmg",
+                "WS 010": "lightdualmg",
+                "WS 005": "lightdualmg",
+                "WS 012": "lightdualmg",
+                "WS 011": "lightdualmg",
+                "WS 004": "lightdualmg",
+                "WS 007": "lightdualmg",
+                "WS 014": "lightdualmg",
+                "WS 013": "lightdualmg",
+                "WS 006": "lightdualmg",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

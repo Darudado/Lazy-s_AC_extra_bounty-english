@@ -1,0 +1,52 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 2,
+    "goalVariant": false,
+    "hullId": "harbinger",
+    "hullMods": [
+        "adaptive_coils",
+        "heavyarmor",
+        "missleracks",
+        "armoredweapons",
+        "autorepair",
+        "auxiliarythrusters",
+        "blast_doors",
+        "magazines",
+        "reinforcedhull",
+        
+    ],
+    "permaMods": [
+        "adaptive_coils",
+        "heavyarmor",
+        "missleracks",
+    ],
+    "sMods": [
+        "adaptive_coils",
+        "heavyarmor",
+        "missleracks",
+    ],
+    "suppressedMods": [],
+    "variantId": "harbinger_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "miningblaster",
+                "WS 002": "ionpulser",
+                "WS 003": "ionpulser",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 005": "sabot",
+                "WS 004": "sabot",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,62 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 30,
+    "fluxVents": 5,
+    "goalVariant": false,
+    "hullId": "dominator_xiv",
+    "hullMods": [
+        "autorepair",
+        "heavyarmor",
+        "shield_shunt",
+        "armoredweapons",
+        "blast_doors",
+        "fluxbreakers",
+        "missleracks",
+        "reinforcedhull",
+        "safetyoverrides",
+        "unstable_injector",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "permaMods": [
+        "autorepair",
+        "heavyarmor",
+        "shield_shunt",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "sMods": [
+        "autorepair",
+        "heavyarmor",
+        "shield_shunt",
+    ],
+    "suppressedMods": [],
+    "variantId": "dominator_xiv_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 012": "hellbore",
+                "WS 013": "hellbore",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 015": "jackhammer",
+                "WS 016": "jackhammer",
+                "WS 014": "jackhammer",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,45 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 8,
+    "fluxVents": 10,
+    "goalVariant": false,
+    "hullId": "monitor",
+    "hullMods": [
+        "fluxdistributor",
+        "hardenedshieldemitter",
+        "unstable_injector",
+    ],
+    "permaMods": [
+        "fluxdistributor",
+        "hardenedshieldemitter",
+        "unstable_injector",
+        
+    ],
+    "sMods": [
+        "fluxdistributor",
+        "hardenedshieldemitter",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "monitor_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "flak",
+                "WS 002": "flak",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 003": "ioncannon",
+                "WS 004": "ioncannon",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

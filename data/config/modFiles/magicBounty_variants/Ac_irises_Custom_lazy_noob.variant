@@ -1,0 +1,71 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 42,
+    "goalVariant": false,
+    "hullId": "Ac_irises",
+    "hullMods": [
+        "auxiliarythrusters",
+        "heavyarmor",
+        "unstable_injector",
+        "armoredweapons",
+        "autorepair",
+        "blast_doors",
+        "fluxbreakers",
+        "reinforcedhull",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "permaMods": [
+        "auxiliarythrusters",
+        "heavyarmor",
+        "unstable_injector",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "sMods": [
+        "auxiliarythrusters",
+        "heavyarmor",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_irises_Custom",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0002": "multineedler",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0006": "chaingun",
+                "WS0005": "chaingun",
+                "WS0001": "chaingun",
+                "WS0016": "chaingun",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0018": "Ac_mortar",
+                "WS0013": "Ac_mortar",
+                "WS0017": "Ac_mortar",
+                "WS0003": "Ac_mortar",
+                "WS0012": "Ac_mortar",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

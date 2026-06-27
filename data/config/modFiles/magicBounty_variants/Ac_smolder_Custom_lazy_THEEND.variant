@@ -1,0 +1,61 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 26,
+    "goalVariant": false,
+    "hullId": "Ac_smolder",
+    "hullMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "frontemitter",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_smolder_Custom_lazy_THEEND",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0001": "rifttorpedo",
+                "WS0002": "rifttorpedo",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0004": "resonatormrm",
+                "WS0003": "resonatormrm",
+            }
+        },
+    ],
+    "wings": [
+        "Ac_ash",
+        "Ac_ash",
+        "Ac_ash",
+        "Ac_ash",
+        "Ac_ash",
+    ],
+    "modules": [],
+}

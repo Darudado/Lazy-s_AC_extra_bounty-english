@@ -1,0 +1,47 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 2,
+    "goalVariant": false,
+    "hullId": "brawler_tritachyon",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "high_scatter_amp",
+        "missleracks",
+        "safetyoverrides",
+        "unstable_injector",
+        
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "high_scatter_amp",
+        "missleracks",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "high_scatter_amp",
+        "missleracks",
+    ],
+    "suppressedMods": [],
+    "variantId": "brawler_tritachyon_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "phasebeam",
+                "WS 002": "phasebeam",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 003": "sabot",
+                "WS 004": "sabot",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,94 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 32,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "invictus",
+    "hullMods": [
+        "blast_doors",
+        "insulatedengine",
+        "reinforcedhull",
+        "armoredweapons",
+        "fluxbreakers",
+        "solar_shielding",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "permaMods": [
+        "blast_doors",
+        "insulatedengine",
+        "reinforcedhull",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "sMods": [
+        "blast_doors",
+        "insulatedengine",
+        "reinforcedhull",
+    ],
+    "suppressedMods": [],
+    "variantId": "invictus_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "mjolnir",
+                "WS 010": "hephag",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "mark9",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 026": "gauss",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "multineedler",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 008": "hellbore",
+                "WS 005": "vpdriver",
+                "WS 004": "cyclone",
+                "WS 007": "hammerrack",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "devastator",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 009": "Ac_quadruple_flak",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

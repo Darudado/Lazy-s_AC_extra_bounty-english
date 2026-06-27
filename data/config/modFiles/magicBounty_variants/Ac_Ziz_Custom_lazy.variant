@@ -1,0 +1,66 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 50,
+    "goalVariant": false,
+    "hullId": "Ac_Ziz",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "heavyarmor",
+        "targetingunit",
+        "armoredweapons",
+        "reinforcedhull",
+        "stabilizedshieldemitter",
+        
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "heavyarmor",
+        "targetingunit",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "heavyarmor",
+        "targetingunit",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Ziz_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0011": "tachyonlance",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0014": "hveldriver",
+                "WS0013": "hveldriver",
+                "WS0012": "hveldriver",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0010": "ionbeam",
+                "WS0015": "gravitonbeam",
+                "WS0016": "gravitonbeam",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0008": "Ac_quadruple_flak",
+            }
+        },
+    ],
+    "wings": [
+        "wasp_wing",
+    ],
+    "modules": [],
+}

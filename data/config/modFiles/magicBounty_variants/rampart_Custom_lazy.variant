@@ -1,0 +1,61 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 1,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "rampart",
+    "hullMods": [
+        "armoredweapons",
+        "autorepair",
+        "reinforcedhull",
+        "safetyoverrides",
+        "converted_hangar",
+        "heavyarmor",
+        "missleracks",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "armoredweapons",
+        "autorepair",
+        "reinforcedhull",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "armoredweapons",
+        "autorepair",
+        "reinforcedhull",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "rampart_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "multineedler",
+                "WS 001": "devastator",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "hammerrack",
+            }
+        },
+    ],
+    "wings": [
+        "wasp_wing",
+    ],
+    "modules": [],
+}

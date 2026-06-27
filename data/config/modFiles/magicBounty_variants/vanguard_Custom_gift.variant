@@ -1,0 +1,56 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 1,
+    "fluxVents": 10,
+    "goalVariant": false,
+    "hullId": "vanguard",
+    "hullMods": [
+        "armoredweapons",
+        "auxiliarythrusters",
+        "fluxbreakers",
+        "reinforcedhull",
+        "autorepair",
+        "heavyarmor",
+        "missleracks",
+    ],
+    "permaMods": [
+        "autorepair",
+        "heavyarmor",
+        "missleracks",
+    ],
+    "sMods": [
+        "autorepair",
+        "heavyarmor",
+        "missleracks",
+    ],
+    "suppressedMods": [],
+    "variantId": "vanguard_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 000": "atropos",
+                "WS 002": "atropos",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "sabot",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 005": "lightneedler",
+                "WS 007": "lightneedler",
+                "WS 006": "lightneedler",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,59 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 20,
+    "fluxVents": 1,
+    "goalVariant": false,
+    "hullId": "manticore_luddic_path",
+    "hullMods": [
+        "auxiliarythrusters",
+        "missleracks",
+        "unstable_injector",
+        "armoredweapons",
+        "eccm",
+        "heavyarmor",
+        
+        "increased_maintenance",
+        "comp_storage",
+        "erratic_injector",
+        "faulty_auto",
+        "degraded_drive_field",
+    ],
+    "permaMods": [
+        "auxiliarythrusters",
+        "missleracks",
+        "unstable_injector",
+        "increased_maintenance",
+        "comp_storage",
+        "erratic_injector",
+        "faulty_auto",
+        "degraded_drive_field",
+    ],
+    "sMods": [
+        "auxiliarythrusters",
+        "missleracks",
+        "unstable_injector",
+    ],
+    "suppressedMods": [
+    ],
+    "variantId": "manticore_luddic_path_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "lightneedler",
+                "WS 002": "lightneedler",
+                "WS 003": "lightneedler",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "hammerrack",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

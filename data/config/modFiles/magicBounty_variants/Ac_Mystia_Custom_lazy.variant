@@ -1,0 +1,55 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 9,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "Ac_Mystia",
+    "hullMods": [
+        "autorepair",
+        "heavyarmor",
+        "shield_shunt",
+        "armoredweapons",
+        "blast_doors",
+        "defensive_targeting_array",
+        "fluxbreakers",
+        "insulatedengine",
+        "reinforcedhull",
+        "targetingunit",
+        
+    ],
+    "permaMods": [
+        "autorepair",
+        "heavyarmor",
+        "shield_shunt",
+    ],
+    "sMods": [
+        "autorepair",
+        "heavyarmor",
+        "shield_shunt",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Mystia_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0006": "hveldriver",
+                "WS0001": "hveldriver",
+                "WS0002": "hveldriver",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0005": "heavymauler",
+            }
+        },
+    ],
+    "wings": [
+        "wasp_wing",
+        "wasp_wing",
+    ],
+    "modules": [],
+}

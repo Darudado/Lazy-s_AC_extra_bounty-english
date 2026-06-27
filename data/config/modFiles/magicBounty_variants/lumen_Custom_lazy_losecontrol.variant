@@ -1,0 +1,55 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 3,
+    "goalVariant": false,
+    "hullId": "lumen",
+    "hullMods": [
+        "eccm",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "missleracks",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "eccm",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "eccm",
+        "fluxcoil",
+        "hardenedshieldemitter",
+    ],
+    "suppressedMods": [],
+    "variantId": "lumen_Custom_lazy_losecontrol",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 009": "atropos",
+                "WS 008": "atropos",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 007": "sabot",
+                "WS 006": "sabot",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

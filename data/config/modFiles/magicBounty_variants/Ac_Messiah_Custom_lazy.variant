@@ -1,0 +1,53 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 20,
+    "fluxVents": 9,
+    "goalVariant": false,
+    "hullId": "Ac_Messiah",
+    "hullMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+        "advancedoptics",
+        "frontemitter",
+        "safetyoverrides",
+    ],
+    "permaMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+    ],
+    "sMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Messiah_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0008": "phasebeam",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0009": "lightneedler",
+                "WS0010": "lightneedler",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0007": "phasebeam",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,89 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 49,
+    "goalVariant": false,
+    "hullId": "pegasus",
+    "hullMods": [
+        "missleracks",
+        "targetingunit",
+        "unstable_injector",
+        "armoredweapons",
+        "extendedshieldemitter",
+        "fluxcoil",
+        "fluxdistributor",
+        "hardenedshieldemitter",
+        "magazines",
+        "turretgyros",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "permaMods": [
+        "missleracks",
+        "targetingunit",
+        "unstable_injector",
+        "degraded_engines",
+        "faulty_grid",
+        "comp_structure",
+        "comp_hull",
+        "comp_armor"
+    ],
+    "sMods": [
+        "missleracks",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "pegasus_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 009": "shredder",
+                "WS 008": "shredder",
+                "WS 010": "shredder",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 000": "locust",
+                "WS 001": "locust",
+                "WS 012": "locust",
+                "WS 013": "locust",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "irautolance",
+                "WS 003": "irautolance",
+                "WS 007": "irautolance",
+                "WS 006": "irautolance",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 005": "shredder",
+                "WS 004": "shredder",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 011": "shredder",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

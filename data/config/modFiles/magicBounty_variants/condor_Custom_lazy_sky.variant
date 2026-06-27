@@ -1,0 +1,49 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 17,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "condor",
+    "hullMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "frontemitter",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "expanded_deck_crew",
+        "fluxcoil",
+        "hardenedshieldemitter",
+    ],
+    "suppressedMods": [],
+    "variantId": "condor_Custom_lazy_sky",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "pilum",
+            }
+        },
+    ],
+    "wings": [
+        "broadsword_wing",
+        "broadsword_wing",
+    ],
+    "modules": [],
+}

@@ -1,0 +1,54 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 30,
+    "fluxVents": 25,
+    "goalVariant": false,
+    "hullId": "Ac_Nipponia_oc",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+        "fluxcoil",
+        "safetyoverrides",
+        
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Nipponia_oc_Custom.lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0004": "Ac_oerlikon",
+                "WS0014": "Ac_oerlikon",
+                "WS0013": "Ac_oerlikon",
+                "WS0012": "heavymg",
+                "WS0011": "heavymg",
+                "WS0010": "Ac_oerlikon",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0016": "reaper",
+                "WS0015": "reaper",
+            }
+        },
+    ],
+    "wings": [
+        "sarissa_wing",
+        "sarissa_wing",
+    ],
+    "modules": [],
+}

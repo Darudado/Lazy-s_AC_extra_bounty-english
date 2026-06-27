@@ -1,0 +1,56 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 26,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "Ac_Nipponia",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+        "safetyoverrides",
+        
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Nipponia_Custom.lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0020": "heavymauler",
+                "WS0019": "heavymauler",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0014": "typhoon",
+                "WS0013": "typhoon",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0009": "heavyneedler",
+                "WS0012": "heavyneedler",
+                "WS0011": "heavyneedler",
+                "WS0010": "heavyneedler",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

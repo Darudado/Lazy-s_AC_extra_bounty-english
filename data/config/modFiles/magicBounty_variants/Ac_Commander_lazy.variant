@@ -1,0 +1,85 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 50,
+    "goalVariant": false,
+    "hullId": "Ac_Commander",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+        "armoredweapons",
+        "missleracks",        
+        
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "targetingunit",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Commander_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0027": "plasma",
+                "WS0028": "plasma",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0004": "rifttorpedo",
+                "WS0003": "rifttorpedo",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0029": "phasecl",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0012": "sabot",
+                "WS0011": "sabot",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0020": "sabot",
+                "WS0019": "sabot",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0025": "lightneedler",
+                "WS0001": "lightneedler",
+                "WS0016": "lightneedler",
+                "WS0002": "lightneedler",
+                "WS0005": "flak",
+                "WS0006": "flak",
+            }
+        },
+    ],
+    "wings": [
+        "sarissa_wing",
+        "sarissa_wing",
+    ],
+    "modules": [],
+}

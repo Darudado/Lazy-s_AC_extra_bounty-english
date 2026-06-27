@@ -1,0 +1,68 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 24,
+    "goalVariant": false,
+    "hullId": "Ac_vicious",
+    "hullMods": [
+        "safetyoverrides",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+        "ecm",
+        "fluxbreakers",
+        "nav_relay",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "safetyoverrides",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_vicious_Custom_lazy_THEEND",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0006": "rifttorpedo",
+                "WS0005": "rifttorpedo",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0004": "resonatormrm",
+                "WS0001": "resonatormrm",
+                "WS0003": "resonatormrm",
+                "WS0002": "resonatormrm",
+                "WS0019": "resonatormrm",
+            }
+        },
+    ],
+    "wings": [
+        "Ac_ash",
+        "Ac_ash",
+        "Ac_ash",
+        "Ac_ash",
+    ],
+    "modules": [],
+}

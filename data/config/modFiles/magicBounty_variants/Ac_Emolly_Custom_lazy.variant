@@ -1,0 +1,45 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "Ac_Emolly",
+    "hullMods": [
+        "frontemitter",
+        "hardenedshieldemitter",
+        "unstable_injector",
+        "safetyoverrides",
+    ],
+    "permaMods": [
+        "frontemitter",
+        "hardenedshieldemitter",
+        "unstable_injector",
+    ],
+    "sMods": [
+        "frontemitter",
+        "hardenedshieldemitter",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Emolly_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0004": "lightneedler",
+                "WS0003": "lightneedler",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "Ac_constraintsblaster",
+                "WS0002": "Ac_constraintsblaster",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

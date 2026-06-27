@@ -1,0 +1,64 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 30,
+    "fluxVents": 17,
+    "goalVariant": false,
+    "hullId": "eagle",
+    "hullMods": [
+        "advancedoptics",
+        "reinforcedhull",
+        "targetingunit",
+        "converted_hangar",
+        "hardenedshieldemitter",
+    ],
+    "permaMods": [
+        "advancedoptics",
+        "reinforcedhull",
+        "targetingunit",
+    ],
+    "sMods": [
+        "advancedoptics",
+        "reinforcedhull",
+        "targetingunit",
+    ],
+    "suppressedMods": [],
+    "variantId": "eagle_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 008": "heavyneedler",
+                "WS 007": "heavyneedler",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "breach",
+                "WS 002": "breach",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 013": "heavymauler",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 009": "phasebeam",
+                "WS 005": "phasebeam",
+                "WS 006": "phasebeam",
+            }
+        },
+    ],
+    "wings": [
+        "wasp_wing",
+    ],
+    "modules": [],
+}

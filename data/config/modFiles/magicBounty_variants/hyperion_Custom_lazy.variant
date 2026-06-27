@@ -1,0 +1,44 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 5,
+    "goalVariant": false,
+    "hullId": "hyperion",
+    "hullMods": [
+        "fluxcoil",
+        "hardened_subsystems",
+        "hardenedshieldemitter",
+        "safetyoverrides",
+    ],
+    "permaMods": [
+        "fluxcoil",
+        "hardened_subsystems",
+        "hardenedshieldemitter",
+    ],
+    "sMods": [
+        "fluxcoil",
+        "hardened_subsystems",
+        "hardenedshieldemitter",
+    ],
+    "suppressedMods": [],
+    "variantId": "hyperion_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "heavyneedler",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "phasebeam",
+                "WS 002": "phasebeam",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

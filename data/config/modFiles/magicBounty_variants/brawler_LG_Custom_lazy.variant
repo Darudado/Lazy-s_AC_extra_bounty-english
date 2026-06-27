@@ -1,0 +1,48 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 4,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "brawler_LG",
+    "hullMods": [
+        "hardenedshieldemitter",
+        "high_scatter_amp",
+        "missleracks",
+        "safetyoverrides",
+        
+    ],
+    "permaMods": [
+        "hardenedshieldemitter",
+        "high_scatter_amp",
+        "missleracks",
+    ],
+    "sMods": [
+        "hardenedshieldemitter",
+        "high_scatter_amp",
+        "missleracks",
+    ],
+    "suppressedMods": [
+       
+    ],
+    "variantId": "brawler_LG_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "phasebeam",
+                "WS 002": "phasebeam",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 003": "sabot",
+                "WS 004": "sabot",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

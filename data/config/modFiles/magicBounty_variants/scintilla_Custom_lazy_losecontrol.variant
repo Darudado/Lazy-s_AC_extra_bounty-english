@@ -1,0 +1,64 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 20,
+    "fluxVents": 7,
+    "goalVariant": false,
+    "hullId": "scintilla",
+    "hullMods": [
+        "ecm",
+        "expanded_deck_crew",
+        "nav_relay",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "ecm",
+        "expanded_deck_crew",
+        "nav_relay",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "ecm",
+        "expanded_deck_crew",
+        "nav_relay",
+    ],
+    "suppressedMods": [],
+    "variantId": "scintilla_Custom_lazy_losecontrol",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 006": "resonatormrm",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 008": "heatseeker",
+                "WS 007": "heatseeker",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "mininglaser",
+                "WS 001": "mininglaser",
+            }
+        },
+    ],
+    "wings": [
+        "flash_wing",
+        "flash_wing",
+    ],
+    "modules": [],
+}

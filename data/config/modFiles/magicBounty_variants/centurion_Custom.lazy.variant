@@ -1,0 +1,47 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 5,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "centurion",
+    "hullMods": [
+        "armoredweapons",
+        "autorepair",
+        "unstable_injector",
+        "missile_autoloader",
+        "safetyoverrides",
+        
+    ],
+    "permaMods": [
+        "armoredweapons",
+        "autorepair",
+        "unstable_injector",
+    ],
+    "sMods": [
+        "armoredweapons",
+        "autorepair",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "centurion_Custom.lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "amblaster",
+                "WS 004": "lightneedler",
+                "WS 005": "lightneedler",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "reaper",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,65 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 0,
+    "fluxVents": 8,
+    "goalVariant": false,
+    "hullId": "Ac_colossus4",
+    "hullMods": [
+        "autorepair",
+        "shield_shunt",
+        "unstable_injector",
+        "armoredweapons",
+        "heavyarmor",
+        
+        "increased_maintenance",
+        "comp_storage",
+        "erratic_injector",
+        "faulty_auto",
+        "degraded_drive_field",
+    ],
+    "permaMods": [
+        "autorepair",
+        "shield_shunt",
+        "unstable_injector",
+        "increased_maintenance",
+        "comp_storage",
+        "erratic_injector",
+        "faulty_auto",
+        "degraded_drive_field",
+    ],
+    "sMods": [
+        "autorepair",
+        "shield_shunt",
+        "unstable_injector",
+    ],
+    "suppressedMods": [
+    ],
+    "variantId": "Ac_colossus4_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0008": "Ac_sin",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0004": "jackhammer",
+                "WS0003": "jackhammer",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0006": "lightneedler",
+                "WS0005": "lightneedler",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

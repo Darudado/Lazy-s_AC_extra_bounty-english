@@ -1,0 +1,48 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 18,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "Ac_Echtena",
+    "hullMods": [
+        "fluxcoil",
+        "magazines",
+        "missleracks",
+        "safetyoverrides",
+    ],
+    "permaMods": [
+        "fluxcoil",
+        "magazines",
+        "missleracks",
+    ],
+    "sMods": [
+        "fluxcoil",
+        "magazines",
+        "missleracks",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_Echtena_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "phasecl",
+                "WS0006": "phasecl",
+                "WS0007": "phasecl",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0004": "null",
+                "WS0005": "null",
+                "WS0003": "minipulser",
+                "WS0002": "minipulser",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

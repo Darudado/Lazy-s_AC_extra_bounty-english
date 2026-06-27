@@ -1,0 +1,58 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 15,
+    "goalVariant": false,
+    "hullId": "sunder_LG",
+    "hullMods": [
+        "advancedoptics",
+        "converted_hangar",
+        "targetingunit",
+        "ecm",
+        "stabilizedshieldemitter",
+        
+    ],
+    "permaMods": [
+        "advancedoptics",
+        "converted_hangar",
+        "targetingunit",
+    ],
+    "sMods": [
+        "advancedoptics",
+        "converted_hangar",
+        "targetingunit",
+    ],
+    "suppressedMods": [
+   
+    ],
+    "variantId": "sunder_LG_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "tachyonlance",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "sabot",
+                "WS 005": "sabot",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "gravitonbeam",
+                "WS 004": "gravitonbeam",
+            }
+        },
+    ],
+    "wings": [
+        "wasp_wing",
+    ],
+    "modules": [],
+}

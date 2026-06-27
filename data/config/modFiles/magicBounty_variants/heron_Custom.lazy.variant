@@ -1,0 +1,53 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 1,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "heron",
+    "hullMods": [
+        "expanded_deck_crew",
+        "hardenedshieldemitter",
+        "missleracks",
+        "safetyoverrides",
+        
+    ],
+    "permaMods": [
+        "expanded_deck_crew",
+        "hardenedshieldemitter",
+        "missleracks",
+    ],
+    "sMods": [
+        "expanded_deck_crew",
+        "hardenedshieldemitter",
+        "missleracks",
+    ],
+    "suppressedMods": [],
+    "variantId": "heron_Custom.lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "mininglaser",
+                "WS 002": "mininglaser",
+                "WS 003": "mininglaser",
+                "WS 009": "mininglaser",
+                "WS 010": "mininglaser",
+                "WS 004": "mininglaser",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 005": "phasecl",
+            }
+        },
+    ],
+    "wings": [
+        "flash_wing",
+        "flash_wing",
+        "flash_wing",
+    ],
+    "modules": [],
+}

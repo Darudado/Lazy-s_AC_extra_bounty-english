@@ -1,0 +1,53 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 20,
+    "fluxVents": 9,
+    "goalVariant": false,
+    "hullId": "harbinger",
+    "hullMods": [
+        "hardened_subsystems",
+        "magazines",
+        "reinforcedhull",
+        "safetyoverrides",
+        "adaptive_coils",
+        "blast_doors",
+        "heavyarmor",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "hardened_subsystems",
+        "magazines",
+        "reinforcedhull",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "hardened_subsystems",
+        "magazines",
+        "reinforcedhull",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "harbinger_Custom",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "ionpulser",
+                "WS 002": "ionpulser",
+                "WS 003": "ionpulser",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

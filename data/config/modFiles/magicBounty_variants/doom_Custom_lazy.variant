@@ -1,0 +1,64 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 29,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "doom",
+    "hullMods": [
+        "adaptive_coils",
+        "heavyarmor",
+        "targetingunit",
+        "armoredweapons",
+        "auxiliarythrusters",
+        "missleracks",
+        
+    ],
+    "permaMods": [
+        "adaptive_coils",
+        "heavyarmor",
+        "targetingunit",
+    ],
+    "sMods": [
+        "adaptive_coils",
+        "heavyarmor",
+        "targetingunit",
+    ],
+    "suppressedMods": [],
+    "variantId": "doom_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "phasecl",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "typhoon",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "lightneedler",
+                "WS 005": "lightneedler",
+                "WS 004": "lightneedler",
+                "WS 006": "lightneedler",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 008": "phasebeam",
+                "WS 007": "ionpulser",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,71 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 15,
+    "goalVariant": false,
+    "hullId": "nova",
+    "hullMods": [
+        "magazines",
+        "missleracks",
+        "targetingunit",
+        "safetyoverrides",
+        "ecm",
+        "hardenedshieldemitter",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "magazines",
+        "missleracks",
+        "targetingunit",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "magazines",
+        "missleracks",
+        "targetingunit",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "nova_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "plasma",
+                "WS 001": "plasma",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 009": "resonatormrm",
+                "WS 008": "resonatormrm",
+                "WS 007": "resonatormrm",
+                "WS 006": "resonatormrm",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 002": "ionpulser",
+                "WS 003": "ionpulser",
+                "WS 005": "miningblaster",
+                "WS 004": "miningblaster",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,70 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 34,
+    "goalVariant": false,
+    "hullId": "astral",
+    "hullMods": [
+        "eccm",
+        "expanded_deck_crew",
+        "targetingunit",
+        "extendedshieldemitter",
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "eccm",
+        "expanded_deck_crew",
+        "targetingunit",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "eccm",
+        "expanded_deck_crew",
+        "targetingunit",
+    ],
+    "suppressedMods": [],
+    "variantId": "astral_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 015": "ionbeam",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 012": "pilum_large",
+                "WS 011": "pilum_large",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 023": "gravitonbeam",
+            }
+        },
+    ],
+    "wings": [
+        "flash_wing",
+        "flash_wing",
+        "flash_wing",
+        "flash_wing",
+        "flash_wing",
+        "flash_wing",
+    ],
+    "modules": [],
+}

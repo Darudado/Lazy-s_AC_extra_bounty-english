@@ -1,0 +1,59 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 4,
+    "goalVariant": false,
+    "hullId": "lasher_pather",
+    "hullMods": [
+        "auxiliarythrusters",
+        "missleracks",
+        "unstable_injector",
+        "hardenedshieldemitter",
+        "missile_autoloader",
+        
+        "increased_maintenance",
+        "comp_storage",
+        "erratic_injector",
+        "faulty_auto",
+        "degraded_drive_field",
+    ],
+    "permaMods": [
+        "auxiliarythrusters",
+        "missleracks",
+        "unstable_injector",
+        "increased_maintenance",
+        "comp_storage",
+        "erratic_injector",
+        "faulty_auto",
+        "degraded_drive_field",
+    ],
+    "sMods": [
+        "auxiliarythrusters",
+        "missleracks",
+        "unstable_injector",
+    ],
+    "suppressedMods": [
+    ],
+    "variantId": "lasher_pather_Custom_;lazy",
+    "weaponGroups": [
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 005": "lightneedler",
+                "WS 007": "lightneedler",
+                "WS 006": "lightneedler",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "hammer",
+                "WS 004": "hammer",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

@@ -1,0 +1,20 @@
+{
+	"id":"lazyextrabounty",  # Mod id
+	"name":"lazy的AC赏金拓展 - Lazy bounties for alice pack translated", # Mod 名字
+	"author":"lazy",	# Mod 作者名字
+	"version":"1.0.0", 	# Mod 版本
+	"description":"一些纯手搓的神金赏金，玩的开心",	# Mod 简介
+	"gameVersion":"0.98",	# Mod 对应游戏版本
+#"如有需要，请自行更改版本号"
+	#"jars":["jars/lazyextrabounty.jar"],	# Mod Jar文件，可能用不到
+	"dependencies": [
+		{
+            "id": "MagicLib",
+            "name": "MagicLib",
+        },
+		{
+			"id":"ALICE ", # internal id
+	"name":"ac alice ship pack", # displayed to the player
+		}
+    ],
+}

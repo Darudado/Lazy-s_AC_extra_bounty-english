@@ -1,0 +1,64 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 7,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "hammerhead_LG",
+    "hullMods": [
+        "armoredweapons",
+        "converted_hangar",
+        "missleracks",
+        "safetyoverrides",
+        
+    ],
+    "permaMods": [
+        "armoredweapons",
+        "converted_hangar",
+        "missleracks",
+    ],
+    "sMods": [
+        "armoredweapons",
+        "converted_hangar",
+        "missleracks",
+    ],
+    "suppressedMods": [
+      
+    ],
+    "variantId": "hammerhead_LG_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "phasebeam",
+                "WS 002": "phasebeam",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 003": "sabot",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 004": "atropos",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 005": "lightneedler",
+                "WS 006": "lightneedler",
+            }
+        },
+    ],
+    "wings": [
+        "wasp_wing",
+    ],
+    "modules": [],
+}

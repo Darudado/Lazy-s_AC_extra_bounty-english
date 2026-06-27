@@ -1,0 +1,58 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 8,
+    "fluxVents": 8,
+    "goalVariant": false,
+    "hullId": "glimmer",
+    "hullMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+        "safetyoverrides",
+        "ecm",
+        "missleracks",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "unstable_injector",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "glimmer_Custom_lazy_THEEND",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 001": "heavyblaster",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 005": "sabot",
+                "WS 004": "sabot",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

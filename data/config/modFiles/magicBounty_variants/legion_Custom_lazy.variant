@@ -1,0 +1,63 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 50,
+    "fluxVents": 32,
+    "goalVariant": false,
+    "hullId": "legion",
+    "hullMods": [
+        "eccm",
+        "heavyarmor",
+        "missleracks",
+        "armoredweapons",
+        "autorepair",
+        "expanded_deck_crew",
+        "targetingunit",
+        
+    ],
+    "permaMods": [
+        "eccm",
+        "heavyarmor",
+        "missleracks",
+    ],
+    "sMods": [
+        "eccm",
+        "heavyarmor",
+        "missleracks",
+    ],
+    "suppressedMods": [],
+    "variantId": "legion_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 002": "annihilatorpod",
+                "WS 003": "annihilatorpod",
+                "WS 004": "annihilatorpod",
+                "WS 007": "annihilatorpod",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 005": "phasecl",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS 000": "gauss",
+                "WS 001": "gauss",
+            }
+        },
+    ],
+    "wings": [
+        "sarissa_wing",
+        "broadsword_wing",
+        "broadsword_wing",
+        "broadsword_wing",
+    ],
+    "modules": [],
+}

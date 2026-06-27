@@ -1,0 +1,48 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 10,
+    "fluxVents": 3,
+    "goalVariant": false,
+    "hullId": "shade",
+    "hullMods": [
+        "adaptive_coils",
+        "reinforcedhull",
+        "unstable_injector",
+        "blast_doors",
+        "heavyarmor",
+        "magazines",
+        
+    ],
+    "permaMods": [
+        "adaptive_coils",
+        "reinforcedhull",
+        "unstable_injector",
+    ],
+    "sMods": [
+        "adaptive_coils",
+        "reinforcedhull",
+        "unstable_injector",
+    ],
+    "suppressedMods": [],
+    "variantId": "shade_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 003": "amblaster",
+                "WS 005": "amblaster",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS 001": "reaper",
+                "WS 002": "reaper",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

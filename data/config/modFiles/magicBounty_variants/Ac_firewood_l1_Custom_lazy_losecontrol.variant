@@ -1,0 +1,34 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 20,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "Ac_firewood_l1",
+    "hullMods": [
+        "escort_package",
+        "frontshield",
+    ],
+    "permaMods": [
+        "escort_package",
+        "frontshield",
+    ],
+    "sMods": [
+        "escort_package",
+        "frontshield",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_firewood_l1_Custom_lazy_losecontrol",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0003": "phasecl",
+            }
+        },
+    ],
+    "wings": [
+        "Ac_ash",
+    ],
+    "modules": [],
+}

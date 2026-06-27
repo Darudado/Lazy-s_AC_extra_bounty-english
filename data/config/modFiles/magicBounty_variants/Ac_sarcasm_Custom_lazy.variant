@@ -1,0 +1,88 @@
+{
+    "displayName": "Custom",
+    "fluxCapacitors": 47,
+    "fluxVents": 0,
+    "goalVariant": false,
+    "hullId": "Ac_sarcasm",
+    "hullMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "magazines",
+        "safetyoverrides",
+        "eccm",
+        "ecm",
+        "missleracks",
+        "nav_relay",
+        "targetingunit",
+        "unstable_injector",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "permaMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "magazines",
+        "safetyoverrides",
+        "comp_storage",
+        "increased_maintenance",
+        "erratic_injector",
+        "faulty_auto",
+        "glitched_sensors",
+    ],
+    "sMods": [
+        "fluxcoil",
+        "hardenedshieldemitter",
+        "magazines",
+        "safetyoverrides",
+    ],
+    "suppressedMods": [],
+    "variantId": "Ac_sarcasm_Custom_lazy",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0020": "tpc",
+                "WS0021": "tpc",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0016": "rifttorpedo",
+                "WS0015": "rifttorpedo",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0004": "resonatormrm",
+                "WS0003": "resonatormrm",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0017": "realitydisruptor",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0009": "lightneedler",
+                "WS0012": "lightneedler",
+                "WS0011": "lightneedler",
+                "WS0010": "lightneedler",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}
